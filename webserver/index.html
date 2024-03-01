@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test GET</title>
+</head>
+<body>
+    <form id="form">
+        <input type="number" placeholder="a" name="a">
+        <input type="number" placeholder="b" name="b">
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="result"></div>
+
+    <div>
+        <video controls autoplay loop preload="auto" width="500px" height="250">
+            <source src="./mithra.mov">
+        </video>
+        <img src="./mithra.png" alt="Mithra">
+        <audio controls autoplay preload="auto">
+            <source src="./f1.mp3">
+        </audio>
+    </div>
+
+    <script>
+        document.getElementById("form").addEventListener("submit", async (e) => {
+            e.preventDefault();
+
+            let formData = new FormData(e.target);
+
+            let a = formData.get("a");
+            let b = formData.get("b");
+
+            await fetch(`http://127.0.0.1:8000/add/${a}/${b}`)
+                .then(res => res.json())
+                .then(data => {
+                    document.getElementById("result").innerHTML = data;
+                })
+        })
+    </script>
+</body>
+</html>
