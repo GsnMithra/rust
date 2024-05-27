@@ -1,3 +1,4 @@
+// using structs defined in lib.rs
 use rustdocs::User;
 
 fn main() {

@@ -16,6 +16,7 @@ fn main() {
     //     None => {}
     // }
 
+    // used for single arm matching
     if let Some(c) = get_me_coin() {
         println!("we got a coin, {}", c);
     }

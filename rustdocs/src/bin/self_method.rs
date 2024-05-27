@@ -5,10 +5,12 @@ struct Rectange {
 }
 
 impl Rectange {
+    // Self refers to Rectangle struct
     fn new(height: u32, width: u32) -> Self {
         Rectange { height, width }
     }
 
+    // `self: &Self` is same as just saying `&self`
     fn area(self: &Self) -> u32 {
         self.height * self.width
     }

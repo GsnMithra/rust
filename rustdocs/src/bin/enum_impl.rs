@@ -1,3 +1,12 @@
+// struct WriteMessage(String);
+// struct MoveMessage {
+//     x: i32,
+//     y: i32,
+// }
+// struct ChangeColorMessage(i32, i32, i32);
+// struct QuitMessage;
+
+// shorthand for above defined structs
 #[derive(Debug)]
 enum Message {
     Write(String),

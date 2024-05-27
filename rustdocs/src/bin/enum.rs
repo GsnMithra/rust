@@ -1,3 +1,8 @@
+// enum IPAddr {
+//     V4,
+//     V6,
+// }
+
 #[allow(dead_code, unused)]
 #[derive(Debug)]
 enum IPAddrVariant {

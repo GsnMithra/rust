@@ -15,6 +15,7 @@ impl Rectangle {
     }
 }
 
+// custom toString() method equivalent from Java in Rust
 impl fmt::Debug for Rectangle {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         write!(f, "Rectangle ({}, {})", self.height, self.width)

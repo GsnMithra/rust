@@ -3,6 +3,7 @@ use std::cmp::Ordering;
 use std::io;
 
 fn main() {
+    // generate random number in-between 1 to 100 (inclusive)
     let some_number = rand::thread_rng().gen_range(1..=100);
 
     loop {

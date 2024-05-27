@@ -20,6 +20,8 @@ fn get_new_user(name: String, age: u8, roll_number: i32) -> Student {
 
 fn main() {
     let mut name = String::new();
+
+    // taking input
     io::stdin()
         .read_line(&mut name)
         .expect("name must be entered");
@@ -36,6 +38,7 @@ fn main() {
 
     let mut stu = get_new_user(
         name,
+        // must be trimmed to parse, because of the \n char
         age.trim().parse::<u8>().expect("age must be u8"),
         roll_number
             .trim()

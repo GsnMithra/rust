@@ -1,14 +1,24 @@
-use std::sync::Mutex;
+use std::sync::{Arc, Mutex};
 use std::thread;
 
+// fn main() {
+// let string = Arc::new(Mutex::new(String::from("Hello")));
+
+// let mover = Arc::clone(&string);
+// let first = thread::spawn(move || {
+//     let mut x = mover.lock().unwrap();
+//     x.push_str(", Mithra");
+// });
+
+// first.join().unwrap();
+
+// println!("{}", string.lock().unwrap());
+// }
+
 fn main() {
-    let string = Mutex::new(String::from("Mithra"));
+    let mutex = Arc::new(Mutex::new(0));
 
-    let first = thread::spawn(move || {
-        let count = string.lock().unwrap();
-        println!("{}", count);
-    });
+    let producer = thread::spawn(move || {});
 
-    println!("{}", string.lock().unwrap());
-    first.join().unwrap();
+    let consumer = thread::spawn(move || {});
 }

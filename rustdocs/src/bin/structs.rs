@@ -6,11 +6,15 @@ struct Student {
     roll_number: i32,
 }
 
+// tuple structs
 #[derive(Debug)]
 struct Pair(i32, i32);
 
 #[derive(Debug)]
 struct Point(i32, i32);
+
+// unit structs, will be useful with traits
+// struct User;
 
 fn create_user(name: String, age: u8, roll_number: i32) -> Student {
     Student {
