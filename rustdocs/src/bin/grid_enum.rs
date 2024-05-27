@@ -19,7 +19,7 @@ impl Grid {
         match d {
             Direction::North => self.y += 1,
             Direction::South => self.y -= 1,
-            Direction::West => self.y += 1,
+            Direction::West => self.x -= 1,
             Direction::East => self.x += 1,
         }
     }
