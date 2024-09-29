@@ -17,7 +17,7 @@
 three ways to define modules
 1) inline modules
     mod random {
-        fn get_random() -> u32 {
+        pub fn get_random() -> u32 {
             10
         }
     }

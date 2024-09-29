@@ -1,3 +1,5 @@
+use std::io;
+
 // using structs defined in lib.rs
 use rustdocs::User;
 
