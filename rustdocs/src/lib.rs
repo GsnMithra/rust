@@ -1,3 +1,4 @@
+#[allow(dead_code)]
 // we cannot have a main function in lib.rs
 // fn main () {}
 
