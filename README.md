@@ -1,4 +1,7 @@
-# Rust
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="Rust: Learning Rust: the basics, then WebSockets with Axum." src=".github/readme/hero-light.svg">
+</picture>
 
 
 
